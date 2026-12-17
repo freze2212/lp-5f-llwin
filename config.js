@@ -5,6 +5,7 @@ window.LINK_CONFIG = {
   default: "#",
 
   domains: {
+    "www.www.llgc.uk": "https://www.vvb33.com/home/register?id=729723200",
     "www.www.llvip.uk": "https://www.vvb33.com/home/register?id=729723200",
     "www.www.llqt.uk": "https://www.qqqb33.com/?id=691799205",
     "www.llquocte.us": "https://www.vvb33.com/home/register?id=729723200",
@@ -31,8 +32,8 @@ window.LINK_CONFIG = {
     "www.www.ll886.us": "https://www.vvb33.com/home/register?id=729723200",
     "www.ll886.us": "https://www.vvb33.com/home/register?id=729723200",
     "ll886.us": "https://www.vvb33.com/home/register?id=729723200",
-    "llgc.uk": "https://25llwin.com/home/register?id=458375969",
-    "www.llgc.uk": "https://25llwin.com/home/register?id=458375969",
+    "llgc.uk": "https://www.vvb33.com/home/register?id=729723200",
+    "www.llgc.uk": "https://www.vvb33.com/home/register?id=729723200",
     "llpro.us": "https://25llwin.com/home/register?id=896861006",
     "www.llpro.us": "https://25llwin.com/home/register?id=896861006",
     "llvip.uk": "https://www.vvb33.com/home/register?id=729723200",
