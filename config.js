@@ -5,6 +5,7 @@ window.LINK_CONFIG = {
   default: "#",
 
   domains: {
+    "www.www.llvip.uk": "https://www.vvb33.com/home/register?id=729723200",
     "www.www.llqt.uk": "https://www.qqqb33.com/?id=691799205",
     "www.llquocte.us": "https://www.22llwin.com/home/register?id=896861006",
     "llquocte.us": "https://www.22llwin.com/home/register?id=896861006",
@@ -34,8 +35,8 @@ window.LINK_CONFIG = {
     "www.llgc.uk": "https://25llwin.com/home/register?id=458375969",
     "llpro.us": "https://25llwin.com/home/register?id=896861006",
     "www.llpro.us": "https://25llwin.com/home/register?id=896861006",
-    "llvip.uk": "https://25llwin.com/home/register?id=510718259",
-    "www.llvip.uk": "https://25llwin.com/home/register?id=510718259",
+    "llvip.uk": "https://www.vvb33.com/home/register?id=729723200",
+    "www.llvip.uk": "https://www.vvb33.com/home/register?id=729723200",
     "llqt.uk": "https://www.qqqb33.com/?id=691799205",
     "www.llqt.uk": "https://www.qqqb33.com/?id=691799205",
     "www.www.tiktoka.art": "https://www.gg8843.com/?id=347045808",
